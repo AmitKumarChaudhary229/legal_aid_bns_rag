@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+requests
+# Retrieval & RAG
+rank_bm25
+sentence-transformers
+faiss-cpu
+numpy
+# PDF processing
+pypdf
